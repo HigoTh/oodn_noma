@@ -1,2 +1,1 @@
-# KMSPinchingAntennaSystem
 # oodn_noma
